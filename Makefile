@@ -1,8 +1,15 @@
 NAME = push_swap
 
-SRC = srcs/push_swap.c srcs/check_input.c srcs/utils.c srcs/create_stack.c \
-		srcs/basic_moves.c srcs/rotate_moves.c srcs/complex_moves.c \
-		srcs/complex_moves_prep.c srcs/complex_moves_do.c
+SRC = srcs/push_swap.c \
+		srcs/check_input.c \
+		srcs/utils.c \
+		srcs/create_stack.c \
+		srcs/basic_moves.c \
+		srcs/rotate_moves.c \
+		srcs/complex_moves.c \
+		srcs/complex_moves_prep.c \
+		srcs/complex_moves_do.c
+
 OBJS = ${SRC:.c=.o}
 
 CC = cc
