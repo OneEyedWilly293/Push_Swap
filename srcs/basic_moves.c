@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   basic_moves.c                                      :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jgueon <jgueon@student.hive.fi>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/07/09 16:13:31 by jgueon            #+#    #+#             */
+/*   Updated: 2025/07/09 18:11:58 by jgueon           ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "push_swap.h"
 
@@ -27,7 +38,7 @@ static void	swap(t_stack *top)
 	top->n = top->next->n;
 	top->next->n = tmp;
 	tmp = top->main_index;
-	top->main_index = top->next->main_index;	
+	top->main_index = top->next->main_index;
 	top->next->main_index = tmp;
 }
 
