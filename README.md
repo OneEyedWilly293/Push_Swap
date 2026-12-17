@@ -2,6 +2,8 @@
 
 Sorts a list of numbers using two stacks and a small set of moves, in as few moves as possible. A Hive Helsinki (42 network) project.
 
+![Demo: the moves for five numbers, the move counts for 100 and 500 numbers, and bad input](docs/demo.gif)
+
 The program prints the moves it would make. The numbers start on stack **a**, and stack **b** starts empty. The allowed moves are:
 
 | Move | What it does |
